@@ -1,6 +1,6 @@
 # site-inspirado
 
-[![site-inspirado](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![site-inspirado](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-site-inspirado/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -13,11 +13,11 @@ invitation you’ve already printed, a photo of the shop). The AI asks questions
 match the style of the references, the page gets code-based transitions, and a gate checks that
 visitors can still find the button before you publish.
 
-[Complete guide](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[Complete guide](https://linnoff88-dev.github.io/arckhe-site-inspirado/guia/en/)
 
 Live pilots:
-- **Event** (visual, fictional watercolor wedding): https://linnoff88-dev.github.io/arckhe-/pilotos/evento/
-- **Bakery** (business, order button on the first screen): https://linnoff88-dev.github.io/arckhe-/pilotos/padaria/
+- **Event** (visual, fictional watercolor wedding): https://linnoff88-dev.github.io/arckhe-site-inspirado/arckhe-/pilotos/evento/
+- **Bakery** (business, order button on the first screen): https://linnoff88-dev.github.io/arckhe-site-inspirado/arckhe-/pilotos/padaria/
 
 ## What’s included
 
