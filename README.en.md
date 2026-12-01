@@ -23,13 +23,13 @@ Live pilots:
 
 | Piece | File | Does |
 |---|---|---|
-| Skill | `skill/site-inspirado/SKILL.md` | the 6 steps, with a gate at each one |
-| Questions | `skill/site-inspirado/referencias/perguntas.md` | what to ask before generating, by site type |
-| Measured style | `skill/site-inspirado/scripts/estilo.py` | references → measured palette, suggested roles with contrast, style prompt |
-| Images | `skill/site-inspirado/scripts/imagens.py` | generates in the same style through Codex (image_gen, subscription, references attached), one at a time; contact sheet |
-| Motion | `skill/site-inspirado/runtime/movimento.js` | reveal on scroll, parallax, opening veil, count-up; stops everything with “reduce motion” |
-| Gate | `skill/site-inspirado/scripts/portao.js` | visual × conversion: CTA, errors, weight, mobile, reduce motion |
-| Measure | `skill/site-inspirado/referencias/visual-x-conversao.md` | how much motion to use on a business or visual site |
+| Skill | `skill/arckhe-site-inspirado/SKILL.md` | the 6 steps, with a gate at each one |
+| Questions | `skill/arckhe-site-inspirado/referencias/perguntas.md` | what to ask before generating, by site type |
+| Measured style | `skill/arckhe-site-inspirado/scripts/estilo.py` | references → measured palette, suggested roles with contrast, style prompt |
+| Images | `skill/arckhe-site-inspirado/scripts/imagens.py` | generates in the same style through Codex (image_gen, subscription, references attached), one at a time; contact sheet |
+| Motion | `skill/arckhe-site-inspirado/runtime/movimento.js` | reveal on scroll, parallax, opening veil, count-up; stops everything with “reduce motion” |
+| Gate | `skill/arckhe-site-inspirado/scripts/portao.js` | visual × conversion: CTA, errors, weight, mobile, reduce motion |
+| Measure | `skill/arckhe-site-inspirado/referencias/visual-x-conversao.md` | how much motion to use on a business or visual site |
 
 ## The process, from start to finish (8 steps)
 
@@ -52,7 +52,7 @@ Kit tests: `bash tests/rodar.sh` (style, gate on both pilots, and a bad page tha
 
 ```bash
 ln -s "$PWD/skill/site-inspirado" ~/.claude/skills/site-inspirado
-cd skill/site-inspirado/scripts && npm install && npx playwright install chromium   # only the gate needs it
+cd skill/arckhe-site-inspirado/scripts && npm install && npx playwright install chromium   # only the gate needs it
 ```
 
 Images: Codex CLI signed in to the subscription (`codex exec` with `image_gen`). Fallback: `--motor local` uses a

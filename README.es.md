@@ -20,13 +20,13 @@ Pilotos en línea:
 
 | Elemento | Archivo | Función |
 |---|---|---|
-| Skill | `skill/site-inspirado/SKILL.md` | los 6 pasos, con una prueba en cada uno |
-| Preguntas | `skill/site-inspirado/referencias/perguntas.md` | qué preguntar antes de generar, según el tipo de sitio |
-| Estilo medido | `skill/site-inspirado/scripts/estilo.py` | referencias → paleta medida, roles sugeridos con contraste, prompt de estilo |
-| Imágenes | `skill/site-inspirado/scripts/imagens.py` | genera con el mismo estilo por Codex (image_gen, suscripción, referencias adjuntas), una por vez; hoja de contacto |
-| Movimiento | `skill/site-inspirado/runtime/movimento.js` | revelar al desplazarse, parallax, velo de apertura, conteo; se detiene con “reducir movimiento” |
-| Prueba | `skill/site-inspirado/scripts/portao.js` | visual × conversión: CTA, errores, peso, celular, reducir movimiento |
-| Medida | `skill/site-inspirado/referencias/visual-x-conversao.md` | cuánto movimiento usar en un sitio de negocio y en uno visual |
+| Skill | `skill/arckhe-site-inspirado/SKILL.md` | los 6 pasos, con una prueba en cada uno |
+| Preguntas | `skill/arckhe-site-inspirado/referencias/perguntas.md` | qué preguntar antes de generar, según el tipo de sitio |
+| Estilo medido | `skill/arckhe-site-inspirado/scripts/estilo.py` | referencias → paleta medida, roles sugeridos con contraste, prompt de estilo |
+| Imágenes | `skill/arckhe-site-inspirado/scripts/imagens.py` | genera con el mismo estilo por Codex (image_gen, suscripción, referencias adjuntas), una por vez; hoja de contacto |
+| Movimiento | `skill/arckhe-site-inspirado/runtime/movimento.js` | revelar al desplazarse, parallax, velo de apertura, conteo; se detiene con “reducir movimiento” |
+| Prueba | `skill/arckhe-site-inspirado/scripts/portao.js` | visual × conversión: CTA, errores, peso, celular, reducir movimiento |
+| Medida | `skill/arckhe-site-inspirado/referencias/visual-x-conversao.md` | cuánto movimiento usar en un sitio de negocio y en uno visual |
 
 ## El proceso, de principio a fin (8 pasos)
 
@@ -49,7 +49,7 @@ Pruebas del kit: `bash tests/rodar.sh` (estilo, prueba en los dos pilotos y una 
 
 ```bash
 ln -s "$PWD/skill/site-inspirado" ~/.claude/skills/site-inspirado
-cd skill/site-inspirado/scripts && npm install && npx playwright install chromium   # solo la prueba lo necesita
+cd skill/arckhe-site-inspirado/scripts && npm install && npx playwright install chromium   # solo la prueba lo necesita
 ```
 
 Imágenes: Codex CLI con la suscripción (`codex exec` con `image_gen`). Alternativa: `--motor local` usa un servidor

@@ -17,7 +17,7 @@ O que separa um site comum de um site memorável nêo é o código, é o **proce
 referência visual → perguntas → pesquisa → imagens no mesmo estilo → página com movimento →
 **conferir se a pessoa ainda acha o botêo**.
 
-`S=<pasta desta skill>` · `T=<pasta do site>` (uma por site; use a que a pessoa indicar, ex.: `~/meu-site`; sem indicaçêo, `~/projetos/output/site-inspirado/<slug>`). Trabalhe sempre dentro de `T`.
+`S=<pasta desta skill>` · `T=<pasta do site>` (uma por site; use a que a pessoa indicar, ex.: `~/meu-site`; sem indicaçêo, `~/projetos/output/arckhe-site-inspirado/<slug>`). Trabalhe sempre dentro de `T`.
 
 > O site final NêO usa o visual ARCKHÉ (preto e amarelo). O estilo vem das referências da pessoa.
 > O visual ARCKHÉ vale só para o guia do kit.

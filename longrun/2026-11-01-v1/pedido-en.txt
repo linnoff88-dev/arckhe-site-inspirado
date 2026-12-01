@@ -203,7 +203,7 @@ Translate this HTML page from Brazilian Portuguese to English (global audience).
     <h3>Instale a skill</h3>
     <p>Clone o repositório e ligue a skill ao Claude Code. <code>$T</code> é a pasta <code>meu-site</code> dentro da sua pasta pessoal: as referências vêo em <code>meu-site/refs</code>. <code>S</code> e <code>T</code> só valem no terminal em que você as criou: num terminal novo, rode a terceira linha de novo. Rode as linhas na pasta onde quer guardar o kit (o <code>ln -s</code> usa a pasta atual).</p>
 <pre><span class="k">git clone https://github.com/linnoff88-dev/site-inspirado</span>
-<span class="k">mkdir -p ~/.claude/skills && ln -sfn "$PWD/site-inspirado/skill/site-inspirado" ~/.claude/skills/site-inspirado</span>
+<span class="k">mkdir -p ~/.claude/skills && ln -sfn "$PWD/arckhe-site-inspirado/skill/site-inspirado" ~/.claude/skills/site-inspirado</span>
 <span class="k">S=~/.claude/skills/site-inspirado; T=~/meu-site; mkdir -p $T/refs</span>
 <span class="k">cd $S/scripts && npm install && npx playwright install --with-deps chromium && cd -</span>  <span class="c"># navegador do portêo</span></pre>
   </div></div>

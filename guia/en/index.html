@@ -204,7 +204,7 @@
     <h3>Install the skill</h3>
     <p>Clone the repository and link the skill to Claude Code. <code>$T</code> is the <code>my-site</code> folder inside your home folder: put references in <code>my-site/refs</code>. <code>S</code> and <code>T</code> only apply in the terminal where you created them; in a new terminal, run the third line again. Run these lines in the folder where you want to store the toolkit (the <code>ln -s</code> command uses the current folder).</p>
 <pre><span class="k">git clone https://github.com/linnoff88-dev/site-inspirado</span>
-<span class="k">mkdir -p ~/.claude/skills && ln -sfn "$PWD/site-inspirado/skill/site-inspirado" ~/.claude/skills/site-inspirado</span>
+<span class="k">mkdir -p ~/.claude/skills && ln -sfn "$PWD/arckhe-site-inspirado/skill/site-inspirado" ~/.claude/skills/site-inspirado</span>
 <span class="k">S=~/.claude/skills/site-inspirado; T=~/my-site; mkdir -p $T/refs</span>
 <span class="k">cd $S/scripts && npm install && npx playwright install --with-deps chromium && cd -</span>  <span class="c"># gate browser</span></pre>
   </div></div>

@@ -1,8 +1,8 @@
 ï»¿# site-inspirado
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -29,13 +29,13 @@ Pilotos no ar:
 
 | PeêÂ§a | Arquivo | Faz |
 |---|---|---|
-| Skill | `skill/site-inspirado/SKILL.md` | os 6 passos, com portêÂ£o em cada um |
-| Perguntas | `skill/site-inspirado/referencias/perguntas.md` | o que perguntar antes de gerar, por tipo de site |
-| Estilo medido | `skill/site-inspirado/scripts/estilo.py` | referêÂªncias ê¢â â paleta medida, papêÂ©is sugeridos com contraste, prompt de estilo |
-| Imagens | `skill/site-inspirado/scripts/imagens.py` | gera no mesmo estilo pelo Codex (image_gen, assinatura, referêÂªncias anexadas), uma por vez; folha de contato |
-| Movimento | `skill/site-inspirado/runtime/movimento.js` | revelar na rolagem, parallax, vêÂ©u de abertura, contagem; para tudo com "reduzir movimento" |
-| PortêÂ£o | `skill/site-inspirado/scripts/portao.js` | visual êâ conversêÂ£o: CTA, erros, peso, celular, reduzir movimento |
-| Medida | `skill/site-inspirado/referencias/visual-x-conversao.md` | quanto movimento usar em site de negêÂ³cio e em site visual |
+| Skill | `skill/arckhe-site-inspirado/SKILL.md` | os 6 passos, com portêÂ£o em cada um |
+| Perguntas | `skill/arckhe-site-inspirado/referencias/perguntas.md` | o que perguntar antes de gerar, por tipo de site |
+| Estilo medido | `skill/arckhe-site-inspirado/scripts/estilo.py` | referêÂªncias ê¢â â paleta medida, papêÂ©is sugeridos com contraste, prompt de estilo |
+| Imagens | `skill/arckhe-site-inspirado/scripts/imagens.py` | gera no mesmo estilo pelo Codex (image_gen, assinatura, referêÂªncias anexadas), uma por vez; folha de contato |
+| Movimento | `skill/arckhe-site-inspirado/runtime/movimento.js` | revelar na rolagem, parallax, vêÂ©u de abertura, contagem; para tudo com "reduzir movimento" |
+| PortêÂ£o | `skill/arckhe-site-inspirado/scripts/portao.js` | visual êâ conversêÂ£o: CTA, erros, peso, celular, reduzir movimento |
+| Medida | `skill/arckhe-site-inspirado/referencias/visual-x-conversao.md` | quanto movimento usar em site de negêÂ³cio e em site visual |
 
 ## O processo, do inêÂ­cio ao fim (8 passos)
 
@@ -58,7 +58,7 @@ Testes do kit: `bash tests/rodar.sh` (estilo, portêÂ£o nos dois pilotos e u
 
 ```bash
 ln -s "$PWD/skill/site-inspirado" ~/.claude/skills/site-inspirado
-cd skill/site-inspirado/scripts && npm install && npx playwright install chromium   # sêÂ³ o portêÂ£o precisa
+cd skill/arckhe-site-inspirado/scripts && npm install && npx playwright install chromium   # sêÂ³ o portêÂ£o precisa
 ```
 
 Imagens: Codex CLI logado na assinatura (`codex exec` com `image_gen`). Reserva: `--motor local` usa um servidor
@@ -76,6 +76,6 @@ LicenêÂ§a MIT.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

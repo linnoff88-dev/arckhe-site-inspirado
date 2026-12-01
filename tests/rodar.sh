@@ -2,7 +2,7 @@
 # Testes do kit: estilo medido, portêo nos dois pilotos e regressêo (página ruim tem de ser barrada).
 set -uo pipefail
 cd "$(dirname "$0")/.."
-S=skill/site-inspirado/scripts
+S=skill/arckhe-site-inspirado/scripts
 falhou=0
 passo() { echo "== $1"; }
 

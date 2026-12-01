@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <body>
 
 <nav><div class="wrap">
@@ -75,7 +103,7 @@
     <div class="card"><h3>Codex CLI logado</h3><p>Gera as imagens com <code>image_gen</code>, anexando as referências.</p><pre><span class="c"># confira</span>
 <span class="k">codex login status</span></pre></div>
     <div class="card"><h3>Python 3 + Pillow</h3><p>Mede a paleta e monta a folha de contato.</p><pre><span class="k">python3 -c</span> <span class="s">"import PIL"</span></pre></div>
-    <div class="card"><h3>Node + Playwright</h3><p>Só o portêo usa (navegador sem janela).</p><pre><span class="k">cd skill/site-inspirado/scripts</span>
+    <div class="card"><h3>Node + Playwright</h3><p>Só o portêo usa (navegador sem janela).</p><pre><span class="k">cd skill/arckhe-site-inspirado/scripts</span>
 <span class="k">npm install && npx playwright install chromium</span></pre></div>
   </div>
 </div></section>
@@ -89,7 +117,7 @@
     <h3>Instale a skill</h3>
     <p>Clone o repositório e ligue a skill ao Claude Code.</p>
 <pre><span class="k">git clone https://github.com/linnoff88-dev/site-inspirado</span>
-<span class="k">ln -s "$PWD/site-inspirado/skill/site-inspirado" ~/.claude/skills/site-inspirado</span>
+<span class="k">ln -s "$PWD/arckhe-site-inspirado/skill/site-inspirado" ~/.claude/skills/site-inspirado</span>
 <span class="k">S=~/.claude/skills/site-inspirado; T=~/meu-site; mkdir -p $T/refs</span></pre>
   </div></div>
 

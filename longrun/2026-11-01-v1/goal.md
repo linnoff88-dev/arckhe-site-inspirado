@@ -9,8 +9,8 @@ sem citar a fonte; pilotos NêO usam o visual ARCKHÉ (estilo vem das referênci
 
 ## Pronto quando (comando → saída esperada)
 
-1. `python3 skill/site-inspirado/scripts/estilo.py pilotos/padaria/refs pilotos/padaria/estilo.json` → JSON com ≥5 cores hex e `prompt_estilo` nêo vazio.
-2. `node skill/site-inspirado/scripts/portao.js pilotos/padaria/index.html --tipo negocio` → sai 0; relatório mostra CTA visível em 1440×900 e 390×844, 0 erro de console, reduced-motion respeitado, peso < 3 MB.
+1. `python3 skill/arckhe-site-inspirado/scripts/estilo.py pilotos/padaria/refs pilotos/padaria/estilo.json` → JSON com ≥5 cores hex e `prompt_estilo` nêo vazio.
+2. `node skill/arckhe-site-inspirado/scripts/portao.js pilotos/padaria/index.html --tipo negocio` → sai 0; relatório mostra CTA visível em 1440×900 e 390×844, 0 erro de console, reduced-motion respeitado, peso < 3 MB.
 3. Idem `pilotos/evento/index.html --tipo visual` → sai 0 (CTA pode ficar abaixo da dobra, peso < 8 MB).
 4. Regressêo do portêo: `node .../portao.js tests/ruim.html --tipo negocio` → sai ≠ 0 (página sem CTA na dobra é barrada).
 5. `bash tests/rodar.sh` → "OK" (1–4 juntos).

@@ -19,7 +19,7 @@ for nome in $(python3 -c "import json;print(' '.join(i['nome'] for i in json.loa
     echo "$(date +%T) esperando: livre $(livre) GB / render: $(renders | head -1 | cut -c1-80)"; sleep 30
   done
   echo "$(date +%T) gerando $nome (livre $(livre) GB)"
-  bash "$PESADO" python3 $R/skill/site-inspirado/scripts/imagens.py "$P/plano.json" "$P/estilo.json" "$P/img" --refs "$P/refs" --so "$nome" &
+  bash "$PESADO" python3 $R/skill/arckhe-site-inspirado/scripts/imagens.py "$P/plano.json" "$P/estilo.json" "$P/img" --refs "$P/refs" --so "$nome" &
   pid=$!
   while kill -0 $pid 2>/dev/null; do
     if [ "$(livre)" -lt 20 ]; then
