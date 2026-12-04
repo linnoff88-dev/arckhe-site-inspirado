@@ -1,6 +1,6 @@
 # site-inspirado
 
-[![site-inspirado](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-site-inspirado/guia/en/)
+[![site-inspirado](https://linnoff88-dev.github.io/arckhe-site-inspirado/guia/)](https://linnoff88-dev.github.io/arckhe-site-inspirado/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
