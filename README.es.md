@@ -13,8 +13,8 @@ site-inspirado es un kit con una skill para Claude Code que crea sitios que no p
 [Guía completa](https://linnoff88-dev.github.io/arckhe-site-inspirado/guia/es/)
 
 Pilotos en línea:
-- **Evento** (visual, boda ficticia en acuarela): https://linnoff88-dev.github.io/arckhe-site-inspirado/arckhe-/pilotos/evento/
-- **Panadería** (negocio, botón de pedidos en la primera pantalla): https://linnoff88-dev.github.io/arckhe-site-inspirado/arckhe-/pilotos/padaria/
+- **Evento** (visual, boda ficticia en acuarela): https://linnoff88-dev.github.io/arckhe-site-inspirado/pilotos/evento/
+- **Panadería** (negocio, botón de pedidos en la primera pantalla): https://linnoff88-dev.github.io/arckhe-site-inspirado/pilotos/padaria/
 
 ## Qué incluye
 

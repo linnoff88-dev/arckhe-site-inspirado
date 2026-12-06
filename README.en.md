@@ -16,8 +16,8 @@ visitors can still find the button before you publish.
 [Complete guide](https://linnoff88-dev.github.io/arckhe-site-inspirado/guia/en/)
 
 Live pilots:
-- **Event** (visual, fictional watercolor wedding): https://linnoff88-dev.github.io/arckhe-site-inspirado/arckhe-/pilotos/evento/
-- **Bakery** (business, order button on the first screen): https://linnoff88-dev.github.io/arckhe-site-inspirado/arckhe-/pilotos/padaria/
+- **Event** (visual, fictional watercolor wedding): https://linnoff88-dev.github.io/arckhe-site-inspirado/pilotos/evento/
+- **Bakery** (business, order button on the first screen): https://linnoff88-dev.github.io/arckhe-site-inspirado/pilotos/padaria/
 
 ## What’s included
 
